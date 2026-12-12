@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="rating" content="adult">
+<title>Dani Rios | Links oficiais</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #0b0a0d; color: #fff; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; text-align: center; }
+  main { max-width: 480px; margin: 0 auto; padding-bottom: 32px; }
+  .capa { height: 320px; background: url("capa.jpg") center/cover, url("capa.jpeg") center/cover, url("capa.JPEG") center/cover, url("capa.JPG") center/cover, linear-gradient(135deg, #5b1036, #1a0b2e); }
+  .perfil { width: 120px; height: 120px; border-radius: 50%; margin: -70px auto 14px; border: 3px solid #ff3d7f; background: url("foto.jpg") center/cover, url("foto.jpeg") center/cover, url("foto.JPEG") center/cover, url("foto.JPG") center/cover, #2a1a24; position: relative; }
+  h1 { font-size: 1.7rem; letter-spacing: .04em; }
+  .bio { color: #c9c2cc; margin: 8px 24px 6px; line-height: 1.5; }
+  .aviso { display: inline-block; font-size: .75rem; border: 1px solid #ff3d7f; color: #ff8fb4; border-radius: 99px; padding: 3px 10px; margin-bottom: 20px; }
+  nav { padding: 0 16px; }
+  a.botao { display: block; text-decoration: none; color: #fff; background: #19161d; border: 1px solid #33293a; border-radius: 16px; padding: 16px; margin-bottom: 12px; transition: transform .15s, border-color .15s; }
+  a.botao:hover, a.botao:focus { transform: translateY(-2px); border-color: #ff3d7f; }
+  a.botao strong { display: block; }
+  a.botao span { font-size: .85rem; color: #a9a1ad; }
+  footer { margin-top: 24px; font-size: .75rem; color: #6f6874; }
+  html { scroll-behavior: smooth; }
+  .menu { position: sticky; top: 0; z-index: 2; display: flex; justify-content: center; gap: 22px; padding: 14px; background: rgba(11,10,13,.94); }
+  .menu a { color: #fff; text-decoration: none; font-size: .9rem; }
+  section { padding: 40px 16px 0; scroll-margin-top: 40px; }
+  #links { scroll-margin-top: 60px; }
+  h2 { font-size: 1.3rem; margin-bottom: 14px; color: #ff8fb4; }
+  section p { color: #c9c2cc; line-height: 1.6; }
+  .galeria { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .galeria div { aspect-ratio: 3/4; border-radius: 14px; background: #2a1a24 center/cover; }
+  .redes { display: flex; gap: 12px; padding: 0 16px; }
+  .redes a.botao { flex: 1; }
+  .oficial { margin: 6px 24px 0; font-size: .85rem; color: #a9a1ad; }
+  #idade { position: fixed; inset: 0; z-index: 10; background: #0b0a0d; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px; padding: 24px; }
+  #idade[hidden] { display: none; }
+  #idade button, #idade a { width: 100%; max-width: 320px; padding: 15px; border-radius: 16px; font: inherit; cursor: pointer; text-decoration: none; }
+  #idade button { background: #ff3d7f; border: 0; color: #fff; font-weight: 700; }
+  #idade a { border: 1px solid #33293a; color: #c9c2cc; }
+  .galeria { gap: 14px; }
+  .galeria button { background: #f6f1ea; border: 0; padding: 8px 8px 30px; border-radius: 4px; box-shadow: 0 8px 20px rgba(0,0,0,.5); cursor: pointer; transform: rotate(-2deg); transition: transform .15s; }
+  .galeria button:nth-child(even) { transform: rotate(2deg); }
+  .galeria button:hover, .galeria button:focus { transform: scale(1.04); }
+  .galeria button div { border-radius: 2px; }
+  #zoom { width: 100%; height: 100%; max-width: none; max-height: none; border: 0; background: rgba(0,0,0,.95) center/contain no-repeat; cursor: pointer; }
+  .capa { position: relative; overflow: hidden; }
+  .capa video { width: 100%; height: 100%; object-fit: cover; -webkit-mask-image: linear-gradient(#000 45%, transparent); mask-image: linear-gradient(#000 45%, transparent); }
+  .anel { position: relative; width: 132px; height: 132px; margin: -76px auto 14px; }
+  .anel::before { content: ""; position: absolute; inset: 0; border-radius: 50%; background: conic-gradient(#ff3d7f, #8b2bd9, #ffb347, #ff3d7f); animation: girar 4s linear infinite; }
+  .anel .perfil { position: absolute; inset: 4px; width: auto; height: auto; margin: 0; border: 3px solid #0b0a0d; }
+  h1 { background: linear-gradient(90deg, #ff3d7f, #c77dff, #ff3d7f); background-size: 200% auto; -webkit-background-clip: text; background-clip: text; color: transparent; animation: brilho 5s linear infinite; }
+  a.botao { border-color: #ff3d7f; animation: pulsar 2s ease-in-out infinite; }
+  @keyframes girar { to { transform: rotate(360deg); } }
+  @keyframes brilho { to { background-position: 200% center; } }
+  @keyframes pulsar { 0%, 100% { box-shadow: 0 0 0 0 rgba(255,61,127,.35); } 50% { box-shadow: 0 0 0 5px rgba(255,61,127,0); } }
+  @media (prefers-reduced-motion: reduce) { .anel::before, h1, a.botao { animation: none; } html { scroll-behavior: auto; } }
+  .abertura { font-size: 3.2rem; font-weight: 800; background: linear-gradient(90deg, #ff3d7f 30%, #fff 50%, #c77dff 70%); background-size: 250% auto; -webkit-background-clip: text; background-clip: text; color: transparent; animation: surgir 1.4s ease-out both, brilho 2.5s linear infinite; }
+  @keyframes surgir { from { opacity: 0; transform: scale(.6); filter: blur(12px); } to { opacity: 1; transform: none; filter: blur(0); } }
+  .anel { cursor: pointer; }
+  .coracao { position: fixed; z-index: 5; pointer-events: none; animation: subir 1.8s ease-out forwards; }
+  @keyframes subir { to { opacity: 0; transform: translate(var(--x), -260px) scale(1.6); } }
+  @media (prefers-reduced-motion: reduce) { .abertura { animation: none; } }
+  #idade { overflow: hidden; isolation: isolate; }
+  #idade::before { content: ""; position: absolute; inset: -40px; z-index: -1; background: linear-gradient(rgba(11,10,13,.55), rgba(11,10,13,.8)), url("entrada.jpg") center/cover, url("entrada.jpeg") center/cover, url("entrada.JPEG") center/cover, url("entrada.JPG") center/cover, url("capa.jpg") center/cover, url("capa.jpeg") center/cover, url("capa.JPEG") center/cover, url("capa.JPG") center/cover; filter: blur(16px); }
+  @media (prefers-reduced-motion: reduce) { body::before { animation: none; } }
+  #idade { transition: opacity .8s ease, transform .8s ease, filter .8s ease; }
+  #idade.saindo { opacity: 0; transform: scale(1.35); filter: blur(10px); pointer-events: none; }
+  @media (prefers-reduced-motion: reduce) { #idade { transition: none; } }
+  /* céu rosa suave */
+  html { background: #1c1220; }
+  body { background: transparent; }
+  body::before { content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none; background:
+    radial-gradient(ellipse 45% 9% at 15% 28%, rgba(255,190,160,.13), transparent 100%),
+    radial-gradient(ellipse 50% 10% at 85% 55%, rgba(255,190,160,.12), transparent 100%),
+    radial-gradient(ellipse 60% 12% at 30% 82%, rgba(255,200,150,.16), transparent 100%),
+    linear-gradient(#1c1220, #3a1d35 35%, #7a3452 65%, #b5525a 85%, #e08a55); }
+  .capa { -webkit-mask-image: linear-gradient(#000 55%, transparent); mask-image: linear-gradient(#000 55%, transparent); }
+  .capa video { -webkit-mask-image: none; mask-image: none; }
+  .menu { background: rgba(28,18,32,.94); }
+  #sobre p { white-space: pre-line; }
+</style>
+</head>
+<body>
+<div id="idade" role="dialog" aria-modal="true" aria-label="Aviso de idade">
+  <div class="abertura">Dani Rios</div>
+  <h2>Conteúdo adulto</h2>
+  <p>Esta página é só para maiores de 18 anos.</p>
+  <button type="button" id="entrar">Tenho 18 anos ou mais</button>
+  <a href="https://www.google.com">Sair</a>
+</div>
+<main>
+  <div class="menu"><a href="#links">Links</a><a href="#sobre">Sobre mim</a><a href="#galeria">Galeria</a><a href="#contato">Contato</a></div>
+  <div class="capa"><video src="capa.mp4" autoplay muted loop playsinline onerror="this.remove()"></video></div>
+  <div class="anel" role="button" tabindex="0" aria-label="Mandar corações"><div class="perfil"></div></div>
+  <h1>Dani Rios</h1>
+  <p class="bio">Delicadeza nos detalhes, intensidade na essência. ✨</p>
+  <p class="aviso">Conteúdo para maiores de 18 anos</p>
+
+  <!-- Troque cada SEU-LINK-AQUI pelo endereço completo, começando com https:// -->
+
+  <nav id="links">
+    <a class="botao" href="https://privacy.com.br/checkout/DaniRios_" target="_blank" rel="noopener"><strong>Privacy 🔥</strong><span>Conteúdo exclusivo</span></a>
+    <a class="botao" href="https://fatalfans.com/DaniRios?utm_source=referral&utm_medium=FatalModel&utm_campaign=PerfilAD_DaniRios" target="_blank" rel="noopener"><strong>Fatal Fans 🌶️</strong><span>Perfil VIP</span></a>
+    <a class="botao" href="https://fatalmodel.com/acompanhante/3410381/dani-rios-3410381" target="_blank" rel="noopener"><strong>Fatal Model 💋</strong><span>Meu perfil</span></a>
+    <a class="botao" href="https://t.me/+wRnfVEwQLZI5MWVh" target="_blank" rel="noopener"><strong>Telegram 💬</strong><span>Fale comigo</span></a>
+    <a class="botao" href="SEU-LINK-AQUI" target="_blank" rel="noopener"><strong>Instagram 📸</strong><span>Me siga</span></a>
+  </nav>
+  <p class="oficial">✅ Só estes links são meus. Cuidado com perfis falsos.</p>
+
+  <section id="sobre">
+    <h2>Sobre mim</h2>
+    <p>Prazer, Dani! 💋
+
+Sou uma mulher vaidosa, espontânea e cheia de personalidade. Adoro me cuidar, apreciar os pequenos detalhes e transformar momentos simples em experiências especiais.
+
+Tenho um jeitinho delicado, um sorriso encantador e um lado ousado que você vai gostar de descobrir.
+
+Seja bem-vindo ao meu cantinho! ❤️‍🔥</p>
+  </section>
+
+  <section id="galeria">
+    <h2>Galeria</h2>
+    <div class="galeria">
+      <button type="button" aria-label="Ampliar foto 1"><div style="background-image:url('galeria1.jpg'), url('galeria1.jpeg'), url('galeria1.JPEG'), url('galeria1.JPG')"></div></button>
+      <button type="button" aria-label="Ampliar foto 2"><div style="background-image:url('galeria2.jpg'), url('galeria2.jpeg'), url('galeria2.JPEG'), url('galeria2.JPG')"></div></button>
+      <button type="button" aria-label="Ampliar foto 3"><div style="background-image:url('galeria3.jpg'), url('galeria3.jpeg'), url('galeria3.JPEG'), url('galeria3.JPG')"></div></button>
+      <button type="button" aria-label="Ampliar foto 4"><div style="background-image:url('galeria4.jpg'), url('galeria4.jpeg'), url('galeria4.JPEG'), url('galeria4.JPG')"></div></button>
+      <button type="button" aria-label="Ampliar foto 5"><div style="background-image:url('galeria5.jpg'), url('galeria5.jpeg'), url('galeria5.JPEG'), url('galeria5.JPG')"></div></button>
+      <button type="button" aria-label="Ampliar foto 6"><div style="background-image:url('galeria6.jpg'), url('galeria6.jpeg'), url('galeria6.JPEG'), url('galeria6.JPG')"></div></button>
+      <button type="button" aria-label="Ampliar foto 7"><div style="background-image:url('galeria7.jpg'), url('galeria7.jpeg'), url('galeria7.JPEG'), url('galeria7.JPG')"></div></button>
+      <button type="button" aria-label="Ampliar foto 8"><div style="background-image:url('galeria8.jpg'), url('galeria8.jpeg'), url('galeria8.JPEG'), url('galeria8.JPG')"></div></button>
+      <button type="button" aria-label="Ampliar foto 9"><div style="background-image:url('galeria9.jpg'), url('galeria9.jpeg'), url('galeria9.JPEG'), url('galeria9.JPG')"></div></button>
+      <button type="button" aria-label="Ampliar foto 10"><div style="background-image:url('galeria10.jpg'), url('galeria10.jpeg'), url('galeria10.JPEG'), url('galeria10.JPG')"></div></button>
+      <button type="button" aria-label="Ampliar foto 11"><div style="background-image:url('galeria11.jpg'), url('galeria11.jpeg'), url('galeria11.JPEG'), url('galeria11.JPG')"></div></button>
+      <button type="button" aria-label="Ampliar foto 12"><div style="background-image:url('galeria12.jpg'), url('galeria12.jpeg'), url('galeria12.JPEG'), url('galeria12.JPG')"></div></button>
+      <button type="button" aria-label="Ampliar foto 13"><div style="background-image:url('galeria13.jpg'), url('galeria13.jpeg'), url('galeria13.JPEG'), url('galeria13.JPG')"></div></button>
+      <button type="button" aria-label="Ampliar foto 14"><div style="background-image:url('galeria14.jpg'), url('galeria14.jpeg'), url('galeria14.JPEG'), url('galeria14.JPG')"></div></button>
+      <button type="button" aria-label="Ampliar foto 15"><div style="background-image:url('galeria15.jpg'), url('galeria15.jpeg'), url('galeria15.JPEG'), url('galeria15.JPG')"></div></button>
+      <button type="button" aria-label="Ampliar foto 16"><div style="background-image:url('galeria16.jpg'), url('galeria16.jpeg'), url('galeria16.JPEG'), url('galeria16.JPG')"></div></button>
+    </div>
+  </section>
+
+  <section id="contato">
+    <h2>Contato</h2>
+    <a class="botao" href="SEU-LINK-AQUI" target="_blank" rel="noopener"><strong>Falar comigo 💬</strong><span>Telegram de trabalho</span></a>
+    <a class="botao" href="mailto:EMAIL-DE-TRABALHO"><strong>Parcerias ✉️</strong><span>Publicidade e propostas</span></a>
+  </section>
+
+  <footer>© 2026 Dani Rios</footer>
+</main>
+<dialog id="zoom" aria-label="Foto ampliada (toque para fechar)"></dialog>
+<script>
+  var zoom = document.getElementById('zoom');
+  document.querySelectorAll('.galeria button').forEach(function (b) {
+    b.addEventListener('click', function () {
+      zoom.style.backgroundImage = b.firstElementChild.style.backgroundImage;
+      zoom.showModal();
+    });
+  });
+  zoom.addEventListener('click', function () { zoom.close(); });
+
+  var anel = document.querySelector('.anel');
+  function coracoes() {
+    var r = anel.getBoundingClientRect();
+    for (var i = 0; i < 12; i++) {
+      var c = document.createElement('span');
+      c.className = 'coracao';
+      c.textContent = ['❤️', '💖', '💜'][i % 3];
+      c.style.left = (r.left + r.width / 2 - 10) + 'px';
+      c.style.top = (r.top + r.height / 2) + 'px';
+      c.style.setProperty('--x', (Math.random() * 220 - 110) + 'px');
+      c.style.animationDelay = (i * 0.07) + 's';
+      c.addEventListener('animationend', function (e) { e.target.remove(); });
+      document.body.appendChild(c);
+    }
+  }
+  anel.addEventListener('click', coracoes);
+  anel.addEventListener('keydown', function (e) { if (e.key === 'Enter') coracoes(); });
+
+  var idade = document.getElementById('idade');
+  document.getElementById('entrar').addEventListener('click', function () {
+    idade.classList.add('saindo');
+    setTimeout(function () {
+      idade.hidden = true;
+      if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) coracoes();
+    }, 800);
+  });
+</script>
+</body>
+</html>
